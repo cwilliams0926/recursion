@@ -12,6 +12,9 @@ const fibs = (number) => {
   return current;
 };
 
-const fibsRec = () => {};
+const fibsRec = (number) => {
+  if (number < 2) return number;
+  return fibsRec(number - 1) + fibsRec(number - 2);
+};
 
-export { fibs };
+export { fibs, fibsRec };
